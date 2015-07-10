@@ -13,4 +13,4 @@ move through the GUI, and your agent again gives his move next, and so on. You
 have to implement the alpha-beta-pruning algorithm as described in your text
 book. You can use the utility function given in your text book.
 
-![tictacboard](E:\Rakinsfiles\rakin's L-4 T-1\Artificial Intelligence\Lab\TicTacToe AI\board.png)
+![tictacboard](https://github.com/rakinhaider/Tic-Tac-Toe/blob/master/board.png)
